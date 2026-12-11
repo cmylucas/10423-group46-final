@@ -1,0 +1,5 @@
+--- a/scripts/fast_detect_gpt.py
++++ b/scripts/fast_detect_gpt.py
+@@ -74 +74 @@
+-    scoring_tokenizer = load_tokenizer(args.scoring_model_name, args.dataset, args.cache_dir)
++    scoring_tokenizer = load_tokenizer(args.scoring_model_name, args.cache_dir)
